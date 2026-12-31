@@ -24,3 +24,10 @@ jobs:
 
       - name: Run unit tests
         run: npm test
+      - name: Install dependencies
+        working-directory: public
+        run: npm install
+
+      - name: Run unit tests
+        working-directory: public
+        run: npm test
